@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fikri Nurul Hadi | Visual Merchandising & Retail Promotion</title>
+<meta name="description" content="Portofolio Fikri Nurul Hadi: visual merchandising, promosi retail, dan aplikasi web operasional toko.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F7F4;--card:#fff;--ink:#1B2A35;--muted:#566670;--teal:#0E7C7B;--tag:#F4C430;--line:#D5DBD7;
+--h:'Bricolage Grotesque',system-ui,sans-serif;--b:'Figtree',system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#12191E;--card:#1A242B;--ink:#EAF0EE;--muted:#9FAEB6;--teal:#4FC3BF;--line:#2A3841}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--b)}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font:800 1.05rem var(--h);color:var(--ink);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}nav a:hover{color:var(--ink)}
+.tag{display:inline-block;background:var(--tag);color:#1B2A35;font:600 .78rem var(--b);padding:3px 10px 3px 16px;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%)}
+/* hero */
+.hero{padding:56px 0 48px;display:grid;gap:36px;grid-template-columns:1.4fr 1fr;align-items:center}
+.hero h1{font:800 clamp(2.6rem,8vw,5rem)/.98 var(--h);letter-spacing:-.03em;margin:14px 0 18px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34em;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 20px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:600 .95rem var(--b);text-decoration:none;border-radius:2px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}.btn:hover{border-color:var(--teal)}
+.photo{position:relative;aspect-ratio:4/5;background:var(--line);border-radius:2px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .tag{position:absolute;left:0;bottom:18px;font-size:.85rem;padding:6px 16px 6px 22px}
+/* sections */
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(1.6rem,4vw,2.2rem)/1.1 var(--h);letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:38em}
+/* timeline */
+.job{display:grid;grid-template-columns:150px 1fr;gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border:0}.job time{color:var(--muted);font-size:.9rem}
+.job h3{margin:0;font:600 1.05rem var(--b)}.job .co{color:var(--teal);font-weight:600;font-size:.95rem}
+.job p{margin:6px 0 0;color:var(--muted)}
+/* projects */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{font:500 .92rem var(--b);padding:7px 14px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:2px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:2px;text-align:left;padding:0;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column;transition:border-color .15s}
+.card:hover{border-color:var(--teal)}
+.thumb{aspect-ratio:4/3;background:var(--line);display:grid;place-items:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .ph{font:800 2.4rem var(--h);color:var(--muted);opacity:.5}
+.card .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.card h3{margin:0;font:600 1.05rem/1.3 var(--b)}.card .org{color:var(--muted);font-size:.88rem}
+/* modal */
+dialog{border:0;padding:0;max-width:min(760px,94vw);width:100%;background:var(--card);color:var(--ink);border-radius:2px;max-height:92vh}
+dialog::backdrop{background:rgba(10,18,24,.7)}
+.dlg{padding:22px;display:grid;gap:14px}
+.dlg .imgs{display:grid;gap:10px}.dlg img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.dlg h3{font:800 1.5rem/1.15 var(--h);margin:0}.dlg p{margin:0;color:var(--muted)}
+.dlg .x{justify-self:end;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 14px;cursor:pointer;border-radius:2px;font:500 .9rem var(--b)}
+/* skills */
+.skills{display:grid;gap:0}.skills div{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.skills b{font-weight:600}.skills span{color:var(--muted)}
+/* contact */
+form{display:grid;gap:14px;max-width:520px}
+label{display:grid;gap:5px;font-weight:600;font-size:.92rem}
+input,textarea{font:400 1rem var(--b);padding:10px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:2px;width:100%}
+textarea{min-height:130px;resize:vertical}.hp{position:absolute;left:-9999px}
+#status{min-height:1.4em;font-size:.95rem}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:32px}.photo{max-width:320px;order:-1}
+.job,.skills div{grid-template-columns:1fr}nav a{margin-left:12px;font-size:.9rem}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="#top">Fikri Nurul Hadi</a>
+<nav><a href="#pengalaman">Pengalaman</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a></nav></div></header>
+
+<main id="top" class="wrap">
+<div class="hero">
+  <div>
+    <span class="tag">Tersedia untuk peluang baru</span>
+    <h1>Fikri Nurul Hadi</h1>
+    <p class="lead">Saya menata display, merancang materi promosi, dan membangun aplikasi web yang membuat operasional toko lebih rapi. Lebih dari 7 tahun di retail, saat ini Assistant Group Leader VMD di PT AEON Indonesia.</p>
+    <div class="btns"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn alt" href="CV_Fikri_Nurul_Hadi.pdf" download>Unduh CV</a><a class="btn alt" href="#kontak">Kirim pesan</a></div>
+  </div>
+  <div class="photo"><img src="images/foto.jpg" alt="Foto Fikri Nurul Hadi" onerror="this.remove()"><span class="tag">Assistant Group Leader VMD</span></div>
+</div>
+
+<section id="pengalaman">
+  <h2>Pengalaman kerja</h2>
+  <p class="sub">Dari lantai toko hingga aplikasi internal, dalam urutan terbaru.</p>
+  <div class="job"><time>Jul 2025 – sekarang</time><div><h3>Assistant Group Leader VMD</h3><div class="co">PT AEON Indonesia, Tangerang</div><p>Mengelola kesiapan signage, POP banner, dan flyer, memantau pemasangan di area penjualan, serta memastikan aset dan perlengkapan mendukung standar visual toko.</p></div></div>
+  <div class="job"><time>Jul 2022 – Jul 2025</time><div><h3>Staff ISP (Internal Store Promotion)</h3><div class="co">PT Lotte Shopping Indonesia (Lotte Grosir), Serang</div><p>Mendesain materi promosi cetak dan digital, berkoordinasi dengan tim marketing pusat, dan mengelola perlengkapan promosi toko.</p></div></div>
+  <div class="job"><time>Mei 2019 – Jul 2022</time><div><h3>Visual Merchandiser</h3><div class="co">PT Matahari Putra Prima Tbk, Serang</div><p>Menata display dan tata letak visual sesuai tema kampanye bulanan, bekerja sama dengan tim gudang dan manajemen toko.</p></div></div>
+</section>
+
+<section id="proyek">
+  <h2>Proyek pilihan</h2>
+  <p class="sub">Klik kartu untuk melihat foto atau tangkapan layar dan penjelasannya.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section>
+  <h2>Keahlian</h2>
+  <div class="skills">
+    <div><b>Desain grafis</b><span>Adobe Photoshop, Adobe Illustrator, Inkscape, Canva</span></div>
+    <div><b>Visual dan promosi retail</b><span>Visual merchandising, branding, signage, POP display, flyer, banner</span></div>
+    <div><b>Operasional dan digital</b><span>Floor plan, pengelolaan aset promosi, koordinasi tim, desain web, aplikasi web</span></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Mari bicara</h2>
+  <p class="sub">Tulis pesan singkat tentang peluang atau kolaborasi. Saya balas lewat email.</p>
+  <form id="form" novalidate>
+    <label>Nama<input name="name" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Pesan<textarea name="message" required></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit" id="send">Kirim pesan</button>
+    <div id="status" role="status" aria-live="polite"></div>
+  </form>
+  <p class="sub" style="margin-top:22px">Atau langsung: <a href="mailto:fikrinurhahafasy@gmail.com">fikrinurhahafasy@gmail.com</a> · 0852-1581-5248 · <a href="https://linkedin.com/in/fikri-nurul-hadi-9a4835152" target="_blank" rel="noopener">LinkedIn</a></p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Fikri Nurul Hadi. Serang, Banten.</div></footer>
+
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+
+<script>
+/* Isi setelah deploy Apps Script (URL berakhiran /exec). Kosong = form memakai email biasa. */
+const CONTACT_ENDPOINT = '';
+
+const CATS = {all:'Semua', vmd:'Visual merchandising', web:'Aplikasi web'};
+const I = (id, n=1) => Array.from({length:n}, (_,k) => `images/${id}${n>1?'-'+(k+1):''}.jpg`);
+const P = [
+ {c:'vmd',t:'TOPVALU Fresh Produce Display',o:'PT AEON Indonesia',i:I('01'),d:'Display promosi produk TOPVALU dengan warna pink sebagai identitas area. Pengelompokan produk, materi branding, dan elemen promosi membuat area buah segar menonjol dan mudah dikenali.'},
+ {c:'vmd',t:'Christmas & New Year Fruit Display',o:'PT AEON Indonesia',i:I('02',3),d:'Display buah musiman dengan dekorasi merah, ornamen karakter, dan pengelompokan produk untuk membangun suasana perayaan.'},
+ {c:'vmd',t:'In-store Promotional Signage',o:'PT AEON Indonesia',i:I('03'),d:'Hanging signage bertema Christmas & New Year di jalur utama toko, terlihat dari banyak titik agar komunikasi kampanye konsisten.'},
+ {c:'vmd',t:'Food & Beverage Product Communication',o:'PT AEON Indonesia',i:I('04',2),d:'Poster new arrival menu dan new product di area Food & Beverage, serta display promosi Loacker dengan penataan produk terpusat.'},
+ {c:'vmd',t:'BBQ Fair Display',o:'PT Lotte Shopping Indonesia',i:I('05'),d:'Display promosi BBQ Fair yang fungsional dan terstruktur: produk dan perlengkapan dikelompokkan dalam satu area agar mudah dilihat.'},
+ {c:'vmd',t:'Retailer Day Event',o:'PT Lotte Shopping Indonesia',i:I('06'),d:'Penataan area acara Retailer Day (2 Maret 2024): backdrop, area panggung, properti, dan elemen visual yang selaras dengan tema.'},
+ {c:'vmd',t:'Chinese New Year 2024',o:'PT Lotte Shopping Indonesia',i:I('07'),d:'Area buah segar bertema Chinese New Year dengan lampion, ornamen naga, backdrop merah, dan pengelompokan buah.'},
+ {c:'web',t:'Digital Opening & Closing Checklist',o:'PT AEON Indonesia',i:I('08',3),d:'Aplikasi web untuk checklist sebelum toko buka dan saat tutup: status Yes/No, tanda tangan digital, simpan draft, ekspor PDF, dan riwayat lewat halaman admin. Mengurangi kertas dan memudahkan penelusuran.'},
+ {c:'web',t:'AEON Promotion Test',o:'PT AEON Indonesia',i:I('09'),d:'Platform belajar mandiri untuk persiapan Promotion Test: modul, latihan soal, progres per modul, rata-rata dan nilai terbaik, serta rekomendasi materi.'},
+ {c:'web',t:'Satu AEON, Satu Perayaan',o:'PT AEON Indonesia',i:I('10',3),d:'Website informasi dan pendaftaran lomba HUT RI ke-81. Agenda, cabang lomba, dan formulir disatukan; satu perwakilan tim cukup mendaftarkan seluruh anggota.'},
+ {c:'web',t:'Learning Journey Monitoring',o:'PT AEON Indonesia',i:I('11',2),d:'Web app untuk memantau penyelesaian modul oleh Staff, Magang, dan PPM. Login NIK, dashboard HR dengan filter, dan ekspor CSV. Data peserta pada tangkapan layar disamarkan.'},
+ {c:'web',t:'HHT/PDE Asset Management',o:'PT AEON Indonesia',i:I('12',3),d:'Pencatatan peminjaman dan pengembalian perangkat HHT/PDE dengan status ketersediaan, riwayat transaksi, dan dokumentasi foto. Identitas pada tangkapan layar disamarkan.'},
+ {c:'web',t:'SPARI Election 2026',o:'PT AEON Indonesia',i:I('13',3),d:'Sistem pemilihan digital Wakil Ketua SPARI: satu ID untuk satu suara, hasil dalam angka dan grafik, serta menu admin. Foto dan nama kandidat disamarkan.'}
+];
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+let cat = 'all';
+
+function img(src, alt, ph){
+  const im = document.createElement('img');
+  im.src = src; im.alt = alt; im.loading = 'lazy';
+  im.onerror = () => { const d = document.createElement('div'); d.className='ph'; d.textContent = ph; im.replaceWith(d); };
+  return im;
+}
+function render(){
+  $('#filters').innerHTML = Object.entries(CATS).map(([k,v]) => `<button data-c="${k}" aria-pressed="${k===cat}">${v}</button>`).join('');
+  const g = $('#grid'); g.innerHTML = '';
+  P.forEach((p, n) => {
+    if (cat !== 'all' && p.c !== cat) return;
+    const b = document.createElement('button');
+    b.className = 'card'; b.type = 'button';
+    b.innerHTML = `<div class="thumb"></div><div class="body"><span class="tag">${p.c==='vmd'?'Visual merchandising':'Aplikasi web'}</span><h3>${esc(p.t)}</h3><span class="org">${esc(p.o)}</span></div>`;
+    b.firstChild.append(img(p.i[0], p.t, String(n+1).padStart(2,'0')));
+    b.onclick = () => openProject(p);
+    g.append(b);
+  });
+}
+function openProject(p){
+  const box = $('#dlgBody');
+  box.innerHTML = `<div class="imgs"></div><h3>${esc(p.t)}</h3><span class="org" style="color:var(--teal);font-weight:600">${esc(p.o)}</span><p>${esc(p.d)}</p><button class="x" type="button">Tutup</button>`;
+  p.i.forEach(s => { const im = img(s, p.t, ''); box.querySelector('.imgs').append(im); });
+  box.querySelector('.x').onclick = () => $('#dlg').close();
+  $('#dlg').showModal();
+}
+$('#filters').addEventListener('click', e => { const c = e.target.dataset.c; if (c){ cat = c; render(); } });
+$('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') e.target.close(); });
+render();
+
+$('#form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.target, st = $('#status'), btn = $('#send');
+  const d = Object.fromEntries(new FormData(f));
+  if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || !d.message.trim()){ st.textContent = 'Isi nama, email yang valid, dan pesan.'; return; }
+  if (!CONTACT_ENDPOINT){
+    location.href = `mailto:fikrinurhahafasy@gmail.com?subject=${encodeURIComponent('Pesan portofolio dari '+d.name)}&body=${encodeURIComponent(d.message+'\n\n'+d.name+' ('+d.email+')')}`;
+    return;
+  }
+  btn.disabled = true; btn.textContent = 'Mengirim…'; st.textContent = '';
+  try{
+    await fetch(CONTACT_ENDPOINT, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(d)});
+    st.textContent = 'Pesan terkirim. Terima kasih, saya akan membalas lewat email.'; f.reset();
+  }catch(err){ st.textContent = 'Pesan belum terkirim. Coba lagi atau kirim langsung ke fikrinurhahafasy@gmail.com.'; }
+  btn.disabled = false; btn.textContent = 'Kirim pesan';
+});
+</script>
+</body>
+</html>
