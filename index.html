@@ -118,7 +118,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem;border-top:1px so
 </section>
 
 <section id="kontak">
-  <h2>Mari bicara</h2>
+  <h2>Hubungi saya disini</h2>
   <p class="sub">Tulis pesan singkat tentang peluang atau kolaborasi. Saya balas lewat email.</p>
   <form id="form" novalidate>
     <label>Nama<input name="name" autocomplete="name" required></label>
@@ -137,7 +137,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.88rem;border-top:1px so
 
 <script>
 /* Isi setelah deploy Apps Script (URL berakhiran /exec). Kosong = form memakai email biasa. */
-const CONTACT_ENDPOINT = '';
+const CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyX1l-Lp586eg_O0cYnTpcDs-a3YW5Vus6MIhHFqcHQn8Noz0CcnPZQBTX8U-V--xSINA/exec';
 
 const I = (id, n=1) => Array.from({length:n}, (_,k) => `images/${id}${n>1?'-'+(k+1):''}.jpg`);
 const P = [
